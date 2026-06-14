@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dés Couleur</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="main-content">
+        <h1 class="main-title">DÉS COULEUR</h1>
+
+        <div class="controls-panel">
+            <div class="config-row">
+                <div class="input-group">
+                    <label>🎨 THÈME</label>
+                    <select id="theme-select">
+                        <option value="classic">CLASSIQUE</option>
+                        <option value="bw">B & W</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label>🎲 NOMBRE DE DÉS</label>
+                    <select id="dice-count">
+                        <option value="1">1 DÉ</option>
+                        <option value="2">2 DÉS</option>
+                        <option value="3" selected>3 DÉS</option>
+                        <option value="4">4 DÉS</option>
+                        <option value="5">5 DÉS</option>
+                        <option value="6">6 DÉS</option>
+                    </select>
+                </div>
+            </div>
+
+            <hr class="divider">
+
+            <div class="filter-panel">
+                <label class="filter-title">✅ DÉCOCHEZ POUR EXCLURE UNE COULEUR :</label>
+                <div class="checkbox-container">
+                    <label class="chk-label red"><input type="checkbox" value="Rouge" checked> Rouge</label>
+                    <label class="chk-label orange"><input type="checkbox" value="Orange" checked> Orange</label>
+                    <label class="chk-label yellow"><input type="checkbox" value="Jaune" checked> Jaune</label>
+                    <label class="chk-label green"><input type="checkbox" value="Vert" checked> Vert</label>
+                    <label class="chk-label blue"><input type="checkbox" value="Bleu" checked> Bleu</label>
+                    <label class="chk-label purple"><input type="checkbox" value="Violet" checked> Violet</label>
+                </div>
+            </div>
+        </div>
+
+        <div class="dice-wrapper" id="dice-container">
+            </div>
+
+        <button id="roll-btn" class="roll-btn">LANCER ENCORE !</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
